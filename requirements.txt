@@ -1,0 +1,4 @@
+anthropic
+tavily-python
+pypdf
+python-dotenv
